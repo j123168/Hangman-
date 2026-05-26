@@ -1,0 +1,28 @@
+# Hangman Game
+
+## Description
+This is a simple text-based Hangman Game created using Python.
+
+The player has to guess the hidden word one letter at a time.
+The game allows only 6 wrong guesses.
+
+## Features
+- Random word selection
+- 5 predefined words
+- 6 chances for wrong guesses
+- Console-based gameplay
+
+## Technologies Used
+- Python
+
+## Concepts Used
+- random module
+- while loop
+- if-else statements
+- strings
+- lists
+
+## How to Run
+1. Open the project in VS Code
+2. Run the file using:
+   python hangman.py
